@@ -2,8 +2,8 @@
 
 Projeto desenvolvido como **Avaliação Formativa** da Unidade Curricular **Programação para Dispositivos Móveis (PPDM)** — Habilitação Técnica em Desenvolvimento de Sistemas (**SENAI-SP**).
 
-* **Integrantes da Equipe:** [Seu Nome Aqui]
-* **Turma:** [Sua Turma SENAI]
+* **Integrantes da Equipe:** [Pedro Augusto]
+* **Turma:** [SENAI DEV2]
 * **Tecnologias:** React Native, Expo SDK 57, TypeScript, SQLite, AsyncStorage
 
 ---
@@ -12,20 +12,6 @@ Projeto desenvolvido como **Avaliação Formativa** da Unidade Curricular **Prog
 
 * **Problema:** Dificuldade de mapear pontos de descarte irregular de resíduos ou locais de reciclagem comunitária com comprovação visual e geográfica offline.
 * **Solução:** O **EcoRota** permite que agentes ambientais e cidadãos cadastrem pontos de coleta com coordenadas GPS automáticas, foto de evidência, classificação do resíduo, monitoramento de deslocamento via acelerômetro e lembretes locais.
-
----
-
-## 📱 Prototipagem UI/UX & Telas em Execução
-
-### Wireframe (Figma)
-![Wireframe](./docs/wireframe-figma.png)
-
-### Modo Claro (Light Mode) vs Modo Escuro (Dark Mode)
-| Modo Claro (Light) | Modo Escuro (Dark) |
-| :---: | :---: |
-| ![Light Mode](./docs/tela-light-mode.png) | ![Dark Mode](./docs/tela-dark-mode.png) |
-
----
 
 ## 🗄️ Modelagem de Dados & Arquitetura
 
@@ -59,5 +45,5 @@ $$A = \sqrt{x^2 + y^2 + z^2}$$
 
 1. **Clone o repositório:**
    ```bash
-   git clone [https://github.com/seu-usuario/ecorota-app.git](https://github.com/seu-usuario/ecorota-app.git)
+   git clone [https://github.com/seu-usuario/ecorota-app.git](https://github.com/Pedro-Augusto27/EcoRotaApp)
    cd ecorota-app
